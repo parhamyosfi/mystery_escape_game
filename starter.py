@@ -70,7 +70,7 @@ def play_room():
 
         else:
             print()
-            print("Game over!")
+            print("You escaped the room!")
             return
 
 
