@@ -1,3 +1,4 @@
+
 def show_intro():
     print("==============================")
     print("     MYSTERY ESCAPE GAME")
@@ -10,6 +11,8 @@ def show_intro():
 
 def play_room():
     has_key = False
+    hint_level = 0
+    hints_used = 0
 
     while True:
         print()
@@ -17,8 +20,9 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print("4. Get a hint")
 
-        choice = input("Choose 1, 2, or 3: ")
+        choice = input("Choose 1, 2, 3, or 4: ")
 
         if choice == "1":
             if has_key:
@@ -26,6 +30,7 @@ def play_room():
                 print("You use the key.")
                 print("The door opens!")
                 print("You escaped the room!")
+                print(f"Hints used: {hints_used}")
                 return
             else:
                 print()
@@ -43,6 +48,25 @@ def play_room():
         elif choice == "3":
             print()
             print("The window is too high to reach.")
+
+        elif choice == "4":
+            print()
+
+            if not has_key:
+                if hint_level < 1:
+                    print("HINT: There might be something useful under the table.")
+                    hint_level = 1
+                    hints_used += 1
+                else:
+                    print("You have already received this hint.")
+
+            else:
+                if hint_level < 2:
+                    print("HINT: You have the key! Try checking the door.")
+                    hint_level = 2
+                    hints_used += 1
+                else:
+                    print("You have already received this hint.")
 
         else:
             print()
