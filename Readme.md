@@ -43,7 +43,8 @@ No external Python packages are required.
    ```bash
    py starter.py
    ```
-
+   an picture from the result
+    ![alt text](image.png)
 ## How to Play
 
 Choose an action by entering its number:
