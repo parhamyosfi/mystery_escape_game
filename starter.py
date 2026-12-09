@@ -21,8 +21,9 @@ def play_room():
         print("2. Look under the table")
         print("3. Look at the window")
         print("4. Get a hint")
+        print("5. Check inventory")
 
-        choice = input("Choose 1, 2, 3, or 4: ")
+        choice = input("Choose 1, 2, 3, 4, or 5: ")
 
         if choice == "1":
             if has_key:
@@ -68,10 +69,17 @@ def play_room():
                 else:
                     print("You have already received this hint.")
 
+        elif choice == "5":
+            print()
+
+            if has_key:
+                print("Inventory: You have a small key.")
+            else:
+                print("Inventory: Your inventory is empty.")
+
         else:
             print()
-            print("You escaped the room!")
-            return
+            print("Invalid choice. Please choose 1, 2, 3, 4, or 5.")
 
 
 def main():
