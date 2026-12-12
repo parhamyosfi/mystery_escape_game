@@ -10,7 +10,20 @@ A simple text-based adventure game written in Python. You wake up inside a locke
 - Inspect the window.
 - Request hints when you need help.
 - Track how many hints you have used.
-- Escape by finding the key and checking the door.
+- **Score System:** Earn points by finding the key and escaping.
+- Lose 10 points each time you receive a new hint.
+- Earn 50 points for finding the key.
+- Earn 100 bonus points for escaping successfully.
+- Check your current score during the game.
+- View your final score after completing the game.
+
+## What's New in Version 1.1.0
+
+- Added a new Score System.
+- Added a score display during gameplay.
+- Added points and penalties for different actions.
+- Added a final score summary after escaping.
+- Improved input validation.
 
 ## Requirements
 
@@ -35,16 +48,15 @@ No external Python packages are required.
 3. Run the game:
 
    ```bash
-   python starter.py
+   python main.py
    ```
 
    On some Windows installations, you can use:
 
    ```bash
-   py starter.py
+   py main.py
    ```
-   an picture from the result
-    ![alt text](image.png)
+
 ## How to Play
 
 Choose an action by entering its number:
@@ -53,8 +65,19 @@ Choose an action by entering its number:
 2. Look under the table.
 3. Look at the window.
 4. Get a hint.
+5. Check your score.
 
-Find the key under the table, then check the door to escape. Hints can guide you if you get stuck.
+Find the key under the table, then check the door to escape.
+
+## Scoring System
+
+| Action | Points |
+|---|---:|
+| Find the key | +50 |
+| Use a new hint | -10 |
+| Escape successfully | +100 |
+
+Your final score is displayed when you complete the game.
 
 ## Screenshots
 
@@ -64,7 +87,7 @@ A real gameplay screenshot will be added here.
 
 ```text
 mystery_escape_game/
-├── starter.py
+├── main.py
 ├── README.md
 └── .gitignore
 ```
